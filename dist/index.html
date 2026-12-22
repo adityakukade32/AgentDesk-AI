@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AgentDesk AI · Studio workspace</title><link rel="stylesheet" href="style.css"><script type=module src="app.js"></script></head><body>
+<aside><div class="brand"><b>✳</b> AgentDesk <small>AI</small></div><nav></nav><footer><button id="reset">Reset demo</button><div class="person"><i>FS</i><div>Frame Studio<small>Demo workspace</small></div></div></footer></aside>
+<main><header><div><small>WORKSPACE</small><h1>Overview</h1></div><div class="flex"><button id="engine">Rules mode</button><button class="primary" id="new">+ New invoice</button></div></header>
+<section id="hero">
+<svg id="art" viewBox="0 0 800 260" preserveAspectRatio="none" aria-hidden="true"></svg>
+<h2><span>✦</span> What can I help with?</h2>
+<form id="ask"><input required maxlength="500" aria-label="Agent command" placeholder="Ask AgentDesk to check invoices or draft reminders…"><button>Run task</button></form>
+<div id="suggestions"></div></section>
+<div id="output" aria-live="polite"></div><div id="metrics"></div><div id="view"></div></main>
+<dialog><div class="row"><h2></h2><button id="close" aria-label="Close">×</button></div><div id="body"></div></dialog>
+<div id="toast" role="status"></div></body></html>

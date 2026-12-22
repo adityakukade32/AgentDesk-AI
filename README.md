@@ -1,6 +1,6 @@
 # AgentDesk AI | Studio invoicing
 
-[Try the live demo](https://agentdesk-studio-ak.companionablelyric3.chatgpt.site)
+[Try the live demo](https://adityakukade32.github.io/AgentDesk-AI/)
 
 A portfolio demo for a small photography studio. Use fictional details only. No account, external packages or model key required for the default workflow.
 
@@ -32,7 +32,7 @@ The model classifies one request into a predefined action and filter. The app se
 
 ## Deployment options
 
-For static hosting, publish dist as the root with no build command. This supports Rules mode and optional on-device AI where the browser exposes LanguageModel. Click Rules mode and select Enable on-device AI to try it. Browser support, model downloads and JSON validity vary.
+GitHub Pages serves the docs folder on main. Copy changes from dist into docs before publishing updates. For other static hosting, publish dist as the root with no build command. This supports Rules mode and optional on-device AI where the browser exposes LanguageModel. Click Rules mode and select Enable on-device AI to try it. Browser support, model downloads and JSON validity vary.
 
 For server inference deploy the project root to a Node host with npm start or use the included Dockerfile. Configure the following as runtime secrets on the host, never in dist or Git.
 
